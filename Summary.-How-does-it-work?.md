@@ -13,6 +13,10 @@ Creates and destroys the Window. It is the Module responsable for changing the s
 
 Charges Audios and Music into the Application. It allows to reproduce them from any part of the Application.
 
+### ModuleInput
+
+To detect input from the user. We have not changed anything on this script.
+
 ### ModuleTextures
 
 Charges every Texture into the Application. It also manages them to destroy them when the Application ends. This makes the process of charging textures easier, and prevents memory leaks from forgetting to destroy textures.
