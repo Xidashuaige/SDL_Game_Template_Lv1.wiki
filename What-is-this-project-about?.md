@@ -2,10 +2,33 @@
 
 ## The project
 
-This is a small project made by students. The SDL_Game_Template is a C++ template made with Visual Studio to create small games. This is an improved version of an already existing template. In our version, we improved the template to be more easily understood and used for students. Although this is a project made to help video game students, anyone can use it. Our goal is to make the programming experience more suitable for those who can't spend much time understanding the base of the code, so they can focus on the main issues.
+This is a small project made by students. The SDL_Game_Template is a C++ template made with Visual Studio to create small games. This is an improved version of an already existing template created for the Video game Design and Development degree. In our version, we improved the template to be more easily understood and used for students. Although this is a project made to help video game students, anyone can use it. Our goal is to make the programming experience more suitable for those who can't spend much time understanding the base of the code, so they can focus on the main issues.
 
 ## The Wiki
 
 In this wiki, you can find the explanation for every piece of code in the repository. As said before, the goal here is to make video game student's life easier, nonetheless, you should check the wiki out to try and understand the code you'll be working with. We will provide examples and explanations, so it should be easy to understand.
+
+## Main changes from the original version
+
+We made a lot of changes from the original template. Here is a summary:
+
+There are not so many modules now. We have cut down the number of modules to only the necessary ones. There were many scripts that did not need to be Modules, for they weren't made to be enabled during the whole runtime of the application. The Modules converted to regular scripts are:
+* ModuleFonts
+* ModulePlayer
+* ModuleEnemy
+* ModuleParticles
+* ModuleSceneX (Now converted to ModuleScene, that encapsulates many non-module scenes)
+
+The ModuleRender has been improved to allow different layers of rendering. Therefore, the order of rendering is not important now. You can specify in which layer your texture is, and it will render in the order specified.
+
+The ModuleTextures is now keeping track of the loaded textures. So if you try to load the same texture twice, instead the Load() function will return the already charged texture. This makes memory usage more efficient and less likely to increase in runtime.
+
+We added some features to make the game making process easier. The main addition is the GameObject (or Entity) system. This system makes every object in-game a GameObject, that is cleaned from the scene automatically. This allows to create many objects on a scene and not having to delete them manually. Makes the Scene code cleaner and the programming process simpler.
+
+There is a frame rate control on the Application that fixes your game frame rate on a specified FPS. This allows your game to run on different computers at the same speed. Nonetheless, this is not a perfect system.
+
+We added an OnCollisionExit() function to detect when two colliders cease to collide. This is an extremely useful tool for many game logics.
+
+
 
 
