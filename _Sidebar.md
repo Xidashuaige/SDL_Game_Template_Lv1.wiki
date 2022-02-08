@@ -1,3 +1,4 @@
 # **Index**
 
 [What is this project about?](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/What-is-this-project-about%3F)
+[How does it work?](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Summary.-How-does-it-work%3F)
