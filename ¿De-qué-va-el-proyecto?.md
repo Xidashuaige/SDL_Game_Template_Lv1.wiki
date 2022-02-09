@@ -1,7 +1,9 @@
-El proyecto
+##El proyecto
+
 Este es un pequeño proyecto realizado por estudiantes. El SDL_Game_Template es una plantilla C++ hecha con Visual Studio para crear pequeños juegos. Se trata de una versión mejorada de una plantilla ya existente generada para la carrera de Diseño y Desarrollo de Videojuegos. En nuestra versión, hemos mejorado la plantilla para que sea más fácil de entender y utilizar para los estudiantes. Aunque este es un proyecto hecho para ayudar a los estudiantes de videojuegos, cualquiera puede usarlo. Nuestro objetivo es hacer que la experiencia de programación sea más adecuada para aquellos que no pueden dedicar mucho tiempo a entender la base del código, para que puedan centrarse en los temas principales.
 
-La Wiki
+##La Wiki
+
 En este wiki, puedes encontrar la explicación de cada pieza de código en el repositorio. Como se ha dicho anteriormente, el objetivo de aquí es hacer la vida de los estudiantes de videojuegos más fácil, no obstante, deberías consultar la wiki para intentar entender el código con el que vas a trabajar. Proporcionaremos ejemplos y explicaciones, por lo que debería ser fácil de entender.
 
 Principales cambios respecto a la versión original
