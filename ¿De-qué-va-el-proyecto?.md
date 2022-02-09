@@ -8,7 +8,8 @@ Este es un pequeño proyecto realizado por estudiantes. El SDL_Game_Template es 
 
 En este wiki, puedes encontrar la explicación de cada pieza de código en el repositorio. Como se ha dicho anteriormente, el objetivo de aquí es hacer la vida de los estudiantes de videojuegos más fácil, no obstante, deberías consultar la wiki para intentar entender el código con el que vas a trabajar. Proporcionaremos ejemplos y explicaciones, por lo que debería ser fácil de entender.
 
-Principales cambios respecto a la versión original
+## Principales cambios respecto a la versión original
+
 Hemos hecho muchos cambios con respecto a la plantilla original. Aquí hay un resumen:
 
 Ahora no hay tantos módulos. Hemos reducido el número de módulos a solo los necesarios. Había muchos scripts que no necesitaban ser Módulos, no estaban hechos para ser habilitados durante todo el tiempo de ejecución de la aplicación. Los Módulos convertidos en scripts regulares son:
