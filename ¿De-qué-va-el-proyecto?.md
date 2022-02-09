@@ -14,11 +14,11 @@ Hemos hecho muchos cambios con respecto a la plantilla original. Aquí hay un re
 
 Ahora no hay tantos módulos. Hemos reducido el número de módulos a solo los necesarios. Había muchos scripts que no necesitaban ser Módulos, no estaban hechos para ser habilitados durante todo el tiempo de ejecución de la aplicación. Los Módulos convertidos en scripts regulares son:
 
-ModuleFonts
-ModulePlayer
-ModuleEnemy
-ModuleParticles
-ModuleSceneX (ahora convertido en ModuleScene, que encapsula muchas escenas no modulares)
+* ModuleFonts
+* ModulePlayer
+* ModuleEnemy
+* ModuleParticles
+* ModuleSceneX (ahora convertido en ModuleScene, que encapsula muchas escenas no modulares)
 
 El ModuleRender ha sido mejorado para permitir diferentes capas de renderizado. Por lo tanto, el orden de renderizado no es importante ahora. Puedes especificar en qué capa está tu textura, y se renderizará en el orden especificado.
 
