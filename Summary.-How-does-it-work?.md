@@ -3,6 +3,7 @@
 <p align=justify>
 This template creates an application that works with different Modules at the same time. Once per frame, the Application calls the PreUpdate, Update and PostUpdate functions of each every Module. When the Application is made, it calls Start of each Module, and when it ends, it calls CleanUp of each Module. In summary, the Modules are what makes the Application alive, and consist on the very main functionalities that make the application work.
 This means that only the most basic and important parts of the application should be a Module.
+</p>
 
 Inside of every Module there is a functionality to provide. Here's a Summary of what Every Module does:
 
@@ -23,6 +24,7 @@ To detect input from the user. We have not changed anything on this script.
 <p align=justify>
 Charges every Texture into the Application. It also manages them to destroy them when the Application ends. This makes the process of charging textures easier, and prevents memory leaks from forgetting to destroy textures.
 </p>
+
 ### ModuleRender
 
 It renders all textures once per frame. It also orders them on layers and shows them on the correct order. 
