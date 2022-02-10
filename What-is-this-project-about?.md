@@ -29,11 +29,11 @@ The ModuleRender has been improved to allow different layers of rendering. There
 </p>
 
 <p align=justify>
-The ModuleTextures is now keeping track of the loaded textures. So if you try to load the same texture twice, instead the Load() function will return the already charged texture. This makes memory usage more efficient and less likely to increase in runtime.
+The ModuleTextures is now keeping track of the loaded textures. So if you try to load the same texture twice, <b>instead</b> the Load() function will return the already charged texture. This makes memory usage more efficient and less likely to increase in runtime.
 </p>
 
 <p align=justify>
-We added some features to make the game making process easier. The main addition is the GameObject (or Entity) system. This system makes every object in-game a GameObject, that is cleaned from the scene automatically. This allows to create many objects on a scene and not having to delete them manually. Makes the Scene code cleaner and the programming process simpler.
+We added some features to make the game making process easier. The main addition is the GameObject (or Entity) system. This system makes every in-game object a GameObject, that is cleaned from the scene automatically. This allows to create many objects on a scene and not having to delete them manually. Makes the Scene code cleaner and the programming process simpler.
 </p>
 
 <p align=justify>
