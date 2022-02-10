@@ -11,3 +11,5 @@
 ### Spanish
 
 [¿De qué va el proyecto?](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/%C2%BFDe-qu%C3%A9-va-el-proyecto%3F)
+
+[¿Cómo funciona?](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/%C2%BFDe-qu%C3%A9-va-el-proyecto%3F)
