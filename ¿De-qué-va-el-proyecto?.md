@@ -29,6 +29,7 @@ Ahora no hay tantos módulos. Hemos reducido el número de módulos a solo los n
 <p align=justify>
 El ModuleRender ha sido mejorado para permitir diferentes capas de renderizado. Por lo tanto, el orden de renderizado no es importante ahora. Puedes especificar en qué capa está tu textura, y se renderizará en el orden especificado.  
 </p>
+
 <p align=justify>
 El ModuleTextures ahora lleva la cuenta de las texturas cargadas. Así que si intenta cargar la misma textura dos veces, en su lugar la función Load() devolverá la textura ya cargada. Esto hace que el uso de la memoria sea más eficiente y menos probable que aumente en tiempo de ejecución.
 </p>
