@@ -9,7 +9,7 @@ This is a small project made by students. The SDL_Game_Template is a C++ templat
 ## The Wiki
 
 <p align=justify>
-In this wiki, you can find the explanation for every piece of code in the repository. As said before, the goal here is to make video game student's life easier, nonetheless, you should check the wiki out to try and understand the code you'll be working with. We will provide examples and explanations, so it should be easy to understand.
+In this wiki, you can find the explanation for every piece of code in the repository. As previously mentioned, the goal here is to make video game student's life easier, nonetheless, you should check the wiki out to try and understand the code you'll be working with. We will provide examples and explanations, so it should be easy to understand.
 </p>
 
 ## Main changes from the original version
