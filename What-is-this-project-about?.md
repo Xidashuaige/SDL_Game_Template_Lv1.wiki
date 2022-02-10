@@ -33,7 +33,7 @@ The ModuleTextures is now keeping track of the loaded textures. So if you try to
 </p>
 
 <p align=justify>
-We added some features to make the game making process easier. The main addition is the GameObject (or Entity) system. This system makes every in-game object a GameObject, that is cleaned from the scene automatically. This allows to create many objects on a scene and not having to delete them manually. Makes the Scene code cleaner and the programming process simpler.
+We added some features to make the game making process easier. The main addition is the GameObject (or Entity) system. This system makes every in-game object a GameObject, that is cleaned from the scene automatically. This allows to create many objects on a scene and not having to delete them manually. This system makes the Scene code cleaner and the programming process simpler.
 </p>
 
 <p align=justify>
