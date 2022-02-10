@@ -9,7 +9,9 @@ Inside of every Module there is a functionality to provide. Here's a Summary of 
 
 ### ModuleWindow
 
+<p align=justify>
 Creates and destroys the Window. It is the Module responsable for changing the screen size and toggling between windowed and FullScreen.
+</p>
 
 ### ModuleAudio
 
