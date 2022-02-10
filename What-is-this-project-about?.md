@@ -37,7 +37,7 @@ We added some features to make the game making process easier. The main addition
 </p>
 
 <p align=justify>
-There is a frame rate control on the Application that fixes your game frame rate on a specified FPS. This allows your game to run on different computers at the same speed. Nonetheless, this is not a perfect system.
+There is a system on the Application that fixes your game frame rate on a specified FPS, which allows your game to run on different computers at the same speed. Nonetheless, this is not a perfect system.
 </p>
 
 <p align=justify>
