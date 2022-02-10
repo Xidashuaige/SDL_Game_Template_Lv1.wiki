@@ -26,15 +26,18 @@ Ahora no hay tantos módulos. Hemos reducido el número de módulos a solo los n
 * ModuleParticles
 * ModuleSceneX (ahora convertido en ModuleScene, que encapsula muchas escenas no modulares)
 
-
-El ModuleRender ha sido mejorado para permitir diferentes capas de renderizado. Por lo tanto, el orden de renderizado no es importante ahora. Puedes especificar en qué capa está tu textura, y se renderizará en el orden especificado.
-
+<p align=justify>
+El ModuleRender ha sido mejorado para permitir diferentes capas de renderizado. Por lo tanto, el orden de renderizado no es importante ahora. Puedes especificar en qué capa está tu textura, y se renderizará en el orden especificado.  
+</p>
+<p align=justify>
 El ModuleTextures ahora lleva la cuenta de las texturas cargadas. Así que si intenta cargar la misma textura dos veces, en su lugar la función Load() devolverá la textura ya cargada. Esto hace que el uso de la memoria sea más eficiente y menos probable que aumente en tiempo de ejecución.
+</p>
 <p align=justify>
 Hemos añadido algunas características para facilitar el proceso de creación del juego. La principal adición es el sistema GameObject (o Entidad). Este sistema hace que cada objeto en el juego sea un GameObject, que se limpia de la escena automáticamente. Esto permite crear muchos objetos en una escena y no tener que borrarlos manualmente. Hace que el código de la escena sea más limpio y el proceso de programación más sencillo.
 </p>
 <p align=justify>
 Hay un control de FPS en la aplicación que fija la velocidad de fotogramas de su juego en un FPS especificado. Esto permite que el juego se ejecute en diferentes ordenadores a la misma velocidad. Sin embargo, este no es un sistema perfecto.
 </p>
-
+<p align=justify>
 Hemos añadido una función OnCollisionExit() para detectar cuando dos colliders dejan de colisionar. Esta es una herramienta extremadamente útil para muchas lógicas de juego.
+</p>
