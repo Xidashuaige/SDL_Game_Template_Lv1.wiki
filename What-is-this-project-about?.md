@@ -16,7 +16,7 @@ In this wiki, you can find the explanation for every piece of code in the reposi
 
 We made a lot of changes from the original template. Here is a summary:
 
-There are not so many modules now. We have cut down the number of modules to only the necessary ones. There were many scripts that did not need to be Modules, <color="red">for they weren't made to be enabled during the whole runtime of the application</color>. The Modules converted to regular scripts are:
+There are not so many modules now. We have cut down the number of modules to only the necessary ones. There were many scripts that did not need to be Modules, `they weren't made to be enabled during the whole runtime of the application`. The Modules converted to regular scripts are:
 
 * ModuleFonts
 * ModulePlayer
@@ -29,7 +29,7 @@ The ModuleRender has been improved to allow different layers of rendering. There
 </p>
 
 <p align=justify>
-The ModuleTextures is now keeping track of the loaded textures. So if you try to load the same texture twice, <b>instead</b> the Load() function will return the already charged texture. This makes memory usage more efficient and less likely to increase in runtime.
+The ModuleTextures is now keeping track of the loaded textures. So if you try to load the same texture twice, `instead` the Load() function will return the already charged texture. This makes memory usage more efficient and less likely to increase in runtime.
 </p>
 
 <p align=justify>
