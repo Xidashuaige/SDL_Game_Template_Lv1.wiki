@@ -1,5 +1,3 @@
-# Welcome!
-
 ## The project
 
 <p align=justify>
