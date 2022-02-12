@@ -1,5 +1,3 @@
-# ModuleScene
-
 <p align=justify>
 This is the Module that manages what scene is loaded right now. It also changes the current Scene and has a transition each time it changes Scene.
 </p>
