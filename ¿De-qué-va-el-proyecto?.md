@@ -18,7 +18,7 @@ En este wiki, puedes encontrar la explicación de cada pieza de código en el re
 Hemos hecho muchos cambios con respecto a la plantilla original. Aquí hay un resumen:
 </p>
 
-Ahora no hay tantos módulos. Hemos reducido el número de módulos a solo los necesarios. Había muchos scripts que no necesitaban ser Módulos, no estaban hechos para ser habilitados durante todo el tiempo de ejecución de la aplicación. Los Módulos convertidos en scripts regulares son:
+Ahora no hay tantos módulos. Hemos reducido el número de módulos a solo los necesarios. Había muchos scripts que no necesitaban ser Módulos, no necesitaban ser habilitados durante todo el tiempo de ejecución de la aplicación. Los Módulos convertidos en scripts regulares son:
 
 * ModuleFonts
 * ModulePlayer
