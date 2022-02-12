@@ -1,5 +1,3 @@
-# How does it work?
-
 <p align=justify>
 This template creates an application that works with different Modules at the same time. Once per frame, the Application calls the PreUpdate, Update and PostUpdate functions of each every Module. When the Application is made, it calls Start of each Module, and when it ends, it calls CleanUp of each Module. In summary, the Modules are what makes the Application alive, and consist on the very main functionalities that make the application work.
 This means that only the most basic and important parts of the application should be a Module.
