@@ -1,5 +1,3 @@
-# ModuleScene
-
 <p align=justify>
 Este es el Módulo que gestiona qué escena está cargada en este momento. También cambia la Escena actual y tiene una transición cada vez que cambia de Escena.
 </p>
