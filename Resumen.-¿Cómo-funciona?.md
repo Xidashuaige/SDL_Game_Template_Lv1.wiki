@@ -1,5 +1,3 @@
-# ¿Cómo funciona?
-
 <p align=justify>
 Esta plantilla crea una aplicación que trabaja con diferentes Módulos al mismo tiempo. Una vez por frame, la Aplicación llama a las funciones PreUpdate, Update y PostUpdate de cada uno de los Módulos. Cuando la Aplicación se hace, llama a Start de cada Módulo, y cuando termina, llama a CleanUp de cada Módulo. En resumen, los Módulos son los que dan vida a la Aplicación, y consisten en las principales funcionalidades que hacen que la aplicación funcione.
 Esto significa que sólo las partes más básicas e importantes de la aplicación deben ser un Módulo.
