@@ -43,5 +43,5 @@ We added an OnCollisionExit() function to detect when two colliders cease to col
 </p>
 
 <p align=justify>
-We have removed the Init() function and enable parameter in the modules, since the scenes are destroyed when changing it, and we will not make use of it during this project (however, the Init() function will have an important use in more complex projects).
+We have removed the enable parameter in the modules, since the scenes are destroyed when changing it, and we will not make use of it during this project (however, the enable will have an important use in more complex projects).
 </p>
