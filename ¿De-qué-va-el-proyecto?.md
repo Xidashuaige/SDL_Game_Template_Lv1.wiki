@@ -45,5 +45,5 @@ Hemos añadido una función OnCollisionExit() para detectar cuando dos colliders
 </p>
 
 <p align=justify>
-Hemos quitado el parámetro enable en los módulos, ya que las escenas se destruyen al cambiarlo, y no haremos uso durante este proyecto (no obstante, enable tendrán un uso importante en proyectos más complejos).
+Hemos quitado el parámetro enable en los módulos, ya que en esta plantilla está pensado que solo ejecute una escena en mismo tiempo, y no haremos uso del concepto enable en el proyecto(no obstante, enable tendrán un uso importante en proyectos más complejos).
 </p>
