@@ -43,3 +43,7 @@ Hay un control de FPS en la aplicación que fija la velocidad de fotogramas de s
 <p align=justify>
 Hemos añadido una función OnCollisionExit() para detectar cuando dos colliders dejan de colisionar. Esta es una herramienta extremadamente útil para muchas lógicas de juego.
 </p>
+
+<p align=justify>
+Hemos quitado la función Init() y parámetro enable en los módulos, ya que las escenas se destruyen al cambiarlo, y no haremos uso durante este proyecto (no obstante, la función Init() tendrán un uso importante en proyectos más complejos).
+</p>
