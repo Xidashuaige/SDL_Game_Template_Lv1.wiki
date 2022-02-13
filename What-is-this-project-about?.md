@@ -41,3 +41,7 @@ There is a system on the Application that fixes your game frame rate on a specif
 <p align=justify>
 We added an OnCollisionExit() function to detect when two colliders cease to collide. This is an extremely useful tool for many game logics.
 </p>
+
+<p align=justify>
+We have removed the Init() function since the scenes are destroyed when changing it, and we will not make use of it during this project (however, the Init() function will have an important use in more complex projects).
+</p>
