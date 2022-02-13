@@ -45,5 +45,5 @@ Hemos añadido una función OnCollisionExit() para detectar cuando dos colliders
 </p>
 
 <p align=justify>
-Hemos quitado la función Init() y parámetro enable en los módulos, ya que las escenas se destruyen al cambiarlo, y no haremos uso durante este proyecto (no obstante, la función Init() tendrán un uso importante en proyectos más complejos).
+Hemos quitado el parámetro enable en los módulos, ya que las escenas se destruyen al cambiarlo, y no haremos uso durante este proyecto (no obstante, enable tendrán un uso importante en proyectos más complejos).
 </p>
