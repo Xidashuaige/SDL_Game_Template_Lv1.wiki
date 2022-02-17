@@ -7,7 +7,7 @@ The GameObjects are the class responsable for making every object of the game pa
 
 If an object does not require a position or a collider, it is not a GameObject. An example could be any underlaying system that manages points or time, and does not require a position or has an instance in the gameplay.
 
-Every GameObject will be managed by the scene where it is created. The Scene is responsable for starting, updating and deleting every game object created on scene.
+Every GameObject will be managed by the scene where it is created. The [Scene](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/ModuleScene) is responsable for starting, updating and deleting every game object created on scene.
 
 ## GameObject functions
 
