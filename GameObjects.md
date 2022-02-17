@@ -1,0 +1,42 @@
+# What is a GameObject
+
+The GameObjects are the class responsable for making every object of the game part of a unique system. This class is the father of every in-game object that requires any of the following:
+
+* Position
+* Collider
+
+If an object does not require a position or a collider, it is not a GameObject. An example could be any underlaying system that manages points or time, and does not require a position or has an instance in the gameplay.
+
+Every GameObject will be managed by the scene where it is created. The Scene is responsable for starting, updating and deleting every game object created on scene.
+
+## GameObject functions
+
+The GameObject class containts the following functions:
+
+* Start
+
+  Function to initialize the required varaibles for the GameObject. For example, the gameObject texture, if it has one.
+
+* PreUpdate
+
+  Function for logic that must occur before other main functionalities.
+
+* Update
+
+  Function for updating the game object state. Usually for input.
+
+* PostUpdate
+
+  Last step of the GameObject update. Usually used for drawing. Here is the ideal place to call the render functions for drawing the texture.
+
+* OnCollisionEnter
+
+  Function that triggers when the GameObject collider detects a collision with another Collider.
+
+* OnCollisionExit
+
+  Function that trigger when the GameObject collider detects that the collision with another Collider has ended.
+
+* CleanUp
+
+  Function to deallocate the memory usage.
