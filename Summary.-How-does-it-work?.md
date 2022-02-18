@@ -32,7 +32,7 @@ It renders all textures once per frame. It also orders them on layers and shows 
 ### ModuleCollisions
 
 <p align=justify>
-A very simple Module to control Collisions between Colliders. It's a simplified version of a ModulePhysics, for it only containts intersection logic. There is no Physics in this template
+A very simple Module to control Collisions between Colliders. It's a simplified version of a ModulePhysics, for it only containts intersection logic. There is no Physics in this template.
 </p>
 
 ### ModuleScenes
