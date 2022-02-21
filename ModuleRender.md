@@ -1,4 +1,6 @@
+<p align=justify>
 This Module is the one that manages current rendering objects, sorts them on layers and prints them on screen in the correct order. In order to do this, the module contains a class named RenderObject, where the rendering object information is stored, and a RenderObject's List, where every object is sorted before drawing on screen.
+</p>
 
 ## RenderObject
 
