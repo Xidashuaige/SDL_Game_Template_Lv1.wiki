@@ -28,8 +28,10 @@ The RenderObject class contains the following information:
 
 * speedRegardCamera
 
+<p align=justify>
   The speed at which the object moves regarding the camera. If the camera moves, the object will move accordingly. At Speed 1, the object will move at the same speed as the camera. At speed 0 the object wont move, therefore, it is always on the same position on screen.
   1 = In-Game Objects 0 = HUD, UI, Menus...
+</p>
 
 * Draw
 
