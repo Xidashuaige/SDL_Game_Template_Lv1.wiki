@@ -12,6 +12,8 @@
 
 [GameObject](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/GameObjects)
 
+[Particle](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Particle)
+
 ### Spanish
 
 [¿De qué va el proyecto?](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/%C2%BFDe-qu%C3%A9-va-el-proyecto%3F)
