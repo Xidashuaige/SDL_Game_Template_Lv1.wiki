@@ -41,3 +41,15 @@ A very simple Module to control Collisions between Colliders. It's a simplified 
 The main module to manage the current Scene displayed. The user can only be in one scene at the time. When you change the current scene, you do it using this Module. It ensures there is no memory allocations left behind and Starts the next Scene. It also contains a transition from scene to scene if wanted to.
 </p>
 
+## Setting up the project
+
+To start working with the template you must first change one of the Solution Properties on your Visual Studio project. Go to Properties->Debugging and change Working Directory to _$(SolutionDir)Game_.
+
+Once this is done the project should compile correctly.
+
+## How to use it
+
+If you understand how the template works on a surface level you should be able to use it. Keep in mind you don't need to change any of the code inside the Modules. Instead, you should create Scenes, where your game objects exist and interact, and GameObjects with every entity you must use on your game. You can create custom classes and initialize them on your scene, just make sure you destroy them on CleanUp().
+
+Check [ModuleScene](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/ModuleScene) and [GameObject](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/GameObjects) to learn how to use this basic system.
+
