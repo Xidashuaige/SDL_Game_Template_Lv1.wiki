@@ -50,3 +50,9 @@ To change the current scene use ChangeSceneRequest(). This will need an enum tha
 ## How to add a scene
 
 Check the enum class SceneName and add an item for every scene you add. Then, in the ModuleScene constructor add an instance of the new scene inside the scenes array. 
+
+### Using the Scene methods
+
+After creating a Scene, you will need to override the virtual methods to use it. Remember to call the father methods at the end of your overwritten ones.
+![image](https://user-images.githubusercontent.com/76749150/176868243-52303458-6942-4304-8012-365f839dcd40.png)
+
