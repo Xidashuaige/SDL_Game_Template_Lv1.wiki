@@ -44,5 +44,11 @@ The GameObject class containts the following functions:
 ## Overriding GameObject functions
 
 When using a GameObject you will need to override it's method implementations to create your own code, but you still want to execute the GameObject father methods. To do this, add a call to the GameObject methods at the end of every overwritten method you made.
+
 ![image](https://user-images.githubusercontent.com/76749150/176868819-29b0d9cd-31c8-4ad2-bd38-977b726ae4fb.png)
+
+## Using GameObject Colliders
+
+To create a collider use the protected variable "col", and initialize it using its constructor.
+`col = new Collider({ pos.x,pos.y, 18,24 }, this, "Player", { 3, 0});`
 
