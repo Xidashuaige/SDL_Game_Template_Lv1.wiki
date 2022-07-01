@@ -40,3 +40,9 @@ The GameObject class containts the following functions:
 * CleanUp
 
   Function to deallocate the memory usage.
+
+## Overriding GameObject functions
+
+When using a GameObject you will need to override it's method implementations to create your own code, but you still want to execute the GameObject father methods. To do this, add a call to the GameObject methods at the end of every overwritten method you made.
+![image](https://user-images.githubusercontent.com/76749150/176868819-29b0d9cd-31c8-4ad2-bd38-977b726ae4fb.png)
+
