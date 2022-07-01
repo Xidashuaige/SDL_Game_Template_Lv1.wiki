@@ -50,5 +50,6 @@ When using a GameObject you will need to override it's method implementations to
 ## Using GameObject Colliders
 
 To create a collider use the protected variable "col", and initialize it using its constructor.
+
 `col = new Collider({ pos.x,pos.y, 18,24 }, this, "Player", { 3, 0});`
 
