@@ -19,11 +19,11 @@ The GameObject class containts the following functions:
 
 * PreUpdate
 
-  Function for logic that must occur before other main functionalities.
+  Function for logic that must occur before other main functionalities. Usually for input.
 
 * Update
 
-  Function for updating the game object state. Usually for input.
+  Function for updating the game object state. If you don't want your Collider to follow your GameObject position, you can omit this call.
 
 * PostUpdate
 
