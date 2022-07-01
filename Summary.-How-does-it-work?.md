@@ -29,6 +29,10 @@ Charges every Texture into the Application. It also manages them to destroy them
 
 It renders all textures once per frame. It also orders them on layers and shows them on the correct order. 
 
+### ModuleFonts
+
+Manages the SDL_TTF library and the TTF_Font variables. 
+
 ### ModuleCollisions
 
 <p align=justify>
