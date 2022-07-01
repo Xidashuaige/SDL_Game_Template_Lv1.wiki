@@ -53,3 +53,13 @@ To create a collider use the protected variable "col", and initialize it using i
 
 `col = new Collider({ pos.x,pos.y, 18,24 }, this, "Player", { 3, 0});`
 
+To detect collisions, override the OnCollisionEnter() and OnCollisionExit() methods. 
+Inside these methods you can check what collided with your game object, and execute code depending on the colliding object.
+You can use the `tag` and `name` variables to check what you collided with.
+
+Example:
+
+![image](https://user-images.githubusercontent.com/76749150/176870763-98dc70a7-a16f-4da9-8d8b-6015b6e18659.png)
+
+Also, if you want to access the data of the GameObject you collided, you can cast this object to the desired class. Be careful, if you cast it to an incorrect class it won't work. Check the image above.
+
