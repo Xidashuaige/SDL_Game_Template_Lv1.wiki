@@ -44,3 +44,9 @@ The SceneManager has two main functions:
 On Init you create the _scenes_ array. In here there will be all the scenes of the game. You must add every scene you create in this array.
 On ChangeScene the ModuleScene calls CleanUp() on the current scene and changes the current scene to the one passed on the function. Then calls Start of the new current scene.
 </p>
+
+To change the current scene use ChangeSceneRequest(). This will need an enum that represents the scene you want to change to, and a float for the fade effect speed. 
+
+## How to add a scene
+
+Check the enum class SceneName and add an item for every scene you add. Then, in the ModuleScene constructor add an instance of the new scene inside the scenes array. 
