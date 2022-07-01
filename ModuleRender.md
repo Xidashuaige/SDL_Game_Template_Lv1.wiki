@@ -81,10 +81,12 @@ Every Layer is stored as a RenderLayer, with two variables:
 
   A boolean that determines if the objects rendered on this layer must be sorted. Useful for layers dedicated to Background sprites, where too many textures might reduce the application performance.
 
-* renderObjects
+* RenderObjects
 
   The list of render objects stored on this layer.
 
+By default, sorting is disabled. To enable sorting in a layer check the code inside the Init() function of ModuleRender. 
+Use `renderLayers[layerIndex].sort = true;`
 
 
 
