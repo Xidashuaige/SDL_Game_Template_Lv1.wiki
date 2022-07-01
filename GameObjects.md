@@ -63,5 +63,5 @@ Example:
 
 Also, if you want to access the data of the GameObject you collided, you can cast this object to the desired class. Be careful, if you cast it to an incorrect class it won't work. Check the image above.
 
-If you want to change the collisions color on debug mode (Set to F1) you can change the ´debugColor´ variable inside Collider.
+If you want to change the collisions color on debug mode (Set to F1) you can change the `debugColor` variable inside Collider.
 
