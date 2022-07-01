@@ -41,7 +41,7 @@ The SceneManager has two main functions:
 * Constructor
 
 <p align=justify>
-On Constructor you create the _scenes_ array. In here there will be all the scenes of the game. You must add every scene you create in this array.
+On Constructor you create the `scenes` array. In here there will be all the scenes of the game. You must add every scene you create in this array.
 On ChangeScene the ModuleScene calls CleanUp() on the current scene and changes the current scene to the one passed on the function. Then calls Start of the new current scene.
 </p>
 
