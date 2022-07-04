@@ -13,5 +13,11 @@ The **TTF_Font** can be provided using ModuleFonts. This module manages TTF_Font
 
 To create a Text include the "Text.h" header file and create a new instance. Fill the constructor with the position, Font, string and color.
 
+![image](https://user-images.githubusercontent.com/54333492/177167944-f996c589-3ec1-4cf6-a43d-bf16e8d68751.png)
+
+Fonts opened at Start() must follow the same order as the FontEnum enum.
+
+![image](https://user-images.githubusercontent.com/54333492/177168179-a75db2d6-3546-4084-bfa1-93d29e7e9fe4.png)
+
 Text inherits from GameObject, so you don't need to call any function inside this class. It updates and destroys itself inside the current scene.
 On the other hand, if you want to change a text during runtime, you must keep a reference to this text (Text* reference) and use its method functions.
