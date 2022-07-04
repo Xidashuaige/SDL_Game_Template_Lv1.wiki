@@ -22,6 +22,6 @@
 
 [¿Cómo funciona?](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Resumen.-%C2%BFC%C3%B3mo-funciona%3F)
 
-[Modulo Escena](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Modulo-Escene)
+[ModuleScene (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Modulo-Escene)
 
-[Modulo Render](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Modulo-Render)
+[ModuleRender (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Modulo-Render)
