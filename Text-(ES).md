@@ -9,7 +9,7 @@ Para usar el Texto, necesitarás:
 * String con el texto
 * SDL_Color con su color de texto deseado
 
-El **TTF_Font** esta proporcionado por ModuleFonts. Este módulo gestiona las TTF_Fonts, por lo que no tienes que inicializarlas y destruirlas manualmente cada vez que las uses. Mira el código de la función Start() de ModuleFonts para ver cómo implementar tus propias fuentes. Acuerdate que hay que crear el enum correspondiente de cada fuente en ModuleFont.h.
+El **TTF_Font** esta almacenado por ModuleFonts. Este módulo gestiona las TTF_Fonts, por lo que no tienes que inicializarlas y destruirlas manualmente cada vez que las uses. Mira el código de la función Start() de ModuleFonts para ver cómo implementar tus propias fuentes. Acuerdate que hay que crear el enum correspondiente de cada fuente en ModuleFont.h.
 
 ![image](https://user-images.githubusercontent.com/54333492/177167944-f996c589-3ec1-4cf6-a43d-bf16e8d68751.png)
 
