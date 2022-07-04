@@ -17,4 +17,4 @@ Ejemplos de partículas:
 
 ## Cómo usarla
 
-Para utilizar la clase Particle, necesitarás crear una clase que herede de ella. Luego, puedes agregar los parámetros que necesites para esa partícula. Una vez hecho esto, puedes simplemente crearla en la Escena, o en cualquier otro lugar, cuando sea necesario con un ´New XXXParticle()´.
+Para utilizar la clase Particle, necesitarás crear una clase que herede de ella. Luego, puedes agregar los parámetros que necesites para esa partícula. Una vez hecho esto, puedes simplemente crearla en la Escena, o en cualquier otro lugar, cuando sea necesario con un `New XXXParticle()`.
