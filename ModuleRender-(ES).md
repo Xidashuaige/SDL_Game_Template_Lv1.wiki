@@ -59,7 +59,7 @@ La clase RenderObject contiene la siguiente información:
 
 * TextureCenterX TextureCenterY
 
- Determina la posición del centro de la textura (tambien se puede interpretar como un offset)
+ Determina la posición del centro de la textura (también se puede interpretar como un offset)
 
 ### Variables del Rectángulo
 
@@ -73,7 +73,7 @@ La clase RenderObject contiene la siguiente información:
 
 ## Clasificación de RenderObjects
 
-Cada RenderObject se almacena en la lista de renderObjects en ModuleRender. cada objeto se ordena en base a sus variables "layer"  y "orderInLayer" cada frame. Una vez ordenados, los renderObjects se dibujan en pantalla en el orden correcto.
+Cada RenderObject se almacena en la lista de renderObjects en ModuleRender. Cada objeto se ordena basándonos en sus variables "layer" y "orderInLayer" cada frame. Una vez ordenados, los renderObjects se dibujan en pantalla en el orden correcto.
 
 Cada capa es un RenderLayer, con dos variables:
 
