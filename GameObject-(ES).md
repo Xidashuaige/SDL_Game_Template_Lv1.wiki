@@ -4,7 +4,7 @@ Los GameObjects son la clase responsable de que cada objeto del juego forme part
 
 * Posición
 * Colision
-* Dibujado en cada frame
+* Dibujar en cada frame
 
 Si un objeto no requiere estos elementos, no hace falta que sea un GameObject. Un ejemplo podría ser cualquier sistema manager que gestiona puntos o tiempo, y no requiere una posición o tiene una instancia en el juego.
 
