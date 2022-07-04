@@ -85,5 +85,5 @@ Cada capa es un RenderLayer, con dos variables:
 
   La lista de objetos de renderizado almacenados en esta capa.
 
-Por defecto, la ordenación está desactivada. Para habilitar la ordenación en una capa debe modificar dentro de la función Init() de ModuleRender. 
-Utilice `renderLayers[layerIndex].sort = true;`.
+Por defecto, la ordenación está desactivada. Para habilitar la ordenación en una capa debe modificar dentro de la función Init() de ModuleRender de siguiente forma: 
+`renderLayers[layerIndex].sort = true;`.
