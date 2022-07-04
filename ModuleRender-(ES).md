@@ -87,6 +87,3 @@ Cada capa es un RenderLayer, con dos variables:
 
 Por defecto, la ordenación está desactivada. Para habilitar la ordenación en una capa debe modificar dentro de la función Init() de ModuleRender. 
 Utilice `renderLayers[layerIndex].sort = true;`.
-
-
-Traducción realizada con la versión gratuita del traductor www.DeepL.com/Translator
