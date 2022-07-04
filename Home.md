@@ -24,4 +24,12 @@
 
 [¿Cómo funciona?](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Resumen.-%C2%BFC%C3%B3mo-funciona%3F)
 
-[Modulo Escena](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Modulo-Escene)
+[ModuleScene (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/ModuleScene-(ES))
+
+[ModuleRender (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/ModuleRender-(ES))
+
+[GameObject (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/GameObject-(ES))
+
+[Particle (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Particle-(ES))
+
+[Text (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Text-(ES))
