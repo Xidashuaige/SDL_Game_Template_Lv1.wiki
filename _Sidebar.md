@@ -26,7 +26,7 @@
 
 [ModuleRender (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/ModuleRender-(ES))
 
-[GameObject (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/GameObjects-(ES))
+[GameObject (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/GameObject-(ES))
 
 [Particle (ES)](https://github.com/Xidashuaige/SDL_Game_Template_Lv1/wiki/Particle-(ES))
 
